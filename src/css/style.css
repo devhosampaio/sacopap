@@ -1,7 +1,3 @@
-/* =================================
-   SACOPAP - Estilos globais
-================================= */
-
 :root {
     /* Cores */
     --color-background: #F8FAFC;
@@ -55,5 +51,80 @@ body {
 /* Aplicação */
 
 #app {
+    display: flex;
+    flex-direction: row;
+
     min-height: 100vh;
+}
+
+/* Barra lateral */
+
+#sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+
+    padding: 24px;
+    width: 240px;
+    min-height: 100vh;
+    background-color: var(--color-surface);
+}
+
+#sidebar ul {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    list-style: none;
+    padding: 0;
+}
+
+#sidebar a {
+    display: block;
+
+    padding: 10px 12px;
+
+    text-decoration: none;
+    color: var(--color-text-primary);
+    border-radius: var(--radius-md);
+
+    transition: linear 0.2s;
+}
+
+#sidebar a:hover {
+    background-color: var(--color-surface-secondary);
+}
+
+#sidebar a.active {
+    background-color: var(--color-primary);
+    color: #FFFFFF;
+}
+
+/* Cabeçalho */
+
+#header {
+    background-color: #FFFFFF;
+    padding: 24px;
+    border-bottom: 1px solid var(--color-border);
+}
+
+#header h1 {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+/* Área principal */
+
+.main-content {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+}
+
+/* Conteúdo principal */
+
+#main-content {
+    flex: 1;
+
+    padding: 24px;
 }
