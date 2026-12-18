@@ -128,3 +128,71 @@ body {
 
     padding: 24px;
 }
+
+#main-content h2 {
+    margin-bottom: 24px;
+
+    font-size: 24px;
+    font-weight: 600;
+}
+
+/* Cards do dashboard */
+
+.dashboard-cards {
+    display: flex;
+    flex-direction: row;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.dashboard-card {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 8px;
+
+    min-width: 200px;
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: 20px;
+}
+
+.dashboard-card span {
+    font-size: 14px;
+    color: var(--color-text-secondary);
+}
+
+.dashboard-card strong {
+    font-size: 24px;
+    font-weight: 600;
+}
+
+/* Barra de Ferramentas da Tabela */
+
+.table-toolbar {
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+    align-items: center;
+    margin-top: 24px;
+    margin-bottom: 16px;
+}
+
+.table-toolbar input {
+    width: 160px;
+    height: 40px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    padding: 0 12px;
+    background-color: white;
+}
+
+.table-toolbar select {
+    width: 320px;
+    height: 40px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    padding: 0 12px;
+    background-color: white;
+}
