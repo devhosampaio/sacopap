@@ -180,7 +180,7 @@ body {
 }
 
 .table-toolbar input {
-    width: 160px;
+    width: 320px;
     height: 40px;
     border: 1px solid var(--color-border);
     border-radius: var(--radius-md);
@@ -189,10 +189,19 @@ body {
 }
 
 .table-toolbar select {
-    width: 320px;
+    width: 160px;
     height: 40px;
     border: 1px solid var(--color-border);
     border-radius: var(--radius-md);
     padding: 0 12px;
     background-color: white;
+}
+
+/* Tabela */
+
+.table-container {
+    background-color: #FFFFFF;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    overflow-x: auto;
 }
